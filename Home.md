@@ -21,7 +21,7 @@ RepoCad solves this by using modern programming techniques that allows the user 
 # The manual
 This manual contains a number of chapters to guide users through the many layers of what RepoCad can do. If you skim the first chapter you are already proficient in using RepoCad, but we really recommend you to read on. Some of the tools and methods presented later on can be a true eye-opener for many.
 
-+ Drawing basics
++ [[Drawing-basics|Drawing basics]]
 + Object types
 + Users and user repositories
 + Advanced parametricity
