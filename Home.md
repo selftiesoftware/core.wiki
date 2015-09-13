@@ -19,10 +19,17 @@ Visual programming has tried to solve this problem by letting the user combine a
 RepoCad solves this by using modern programming techniques that allows the user to work with objects instead of geometry. A door in a drawing is now really a door, and that same type of door can be imported and used in other drawings. It can be made wider or longer with a few keystrokes, instead of a few hundred mouse clicks.
 
 # The manual
-This manual contains a number of chapters to guide users through the many layers of what RepoCad can do. If you skim the first chapter you are already proficient in using RepoCad, but we really recommend you to read on. Some of the tools and methods presented later on can be a true eye-opener for many.
+This manual contains a number of chapters to guide users through the many layers of what RepoCad can do. If you skim the first chapter you are already proficient in using RepoCad, but we really recommend you to read on. Some of the tools and methods presented later on can be a true eye-opener for many. 
+
+The manual is still work in progress, and will be developed and expanded on over time. Please refer to the contact section below if you have questions, comments or suggestions.
 
 + [[Drawing-basics|Drawing basics]]
 + Object types
 + Users and user repositories
 + Advanced parametricity
 + Collections
+
+# The people behind RepoCad
+Originally the idea for creating better design tools came from Ole Egholm Jackson, architect and assisting professor at Aarhus School or Architecture, Denmark. He can be contacted via his website on [Aarhus School of Architecture](http://aarch.dk/person/80003ada1922ad4ab7e5d16d99bb664d).
+
+The technology behind the design tools are developed by Jens Egholm Pedersen. He can be contacted via his [GitHub profile page](https://github.com/Jegp).
