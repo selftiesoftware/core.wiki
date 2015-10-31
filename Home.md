@@ -6,7 +6,7 @@ RepoCad is a library of drawings and digital design tools. The library is open a
 The tool is also open and free, but is not like any others you've seen within digital design.
 Together the library and tools are intended to improve the current ways computers are used in design processes. From our perspective 'modern' digital design methods are far behind what the technology allows, in particular when it comes to availability and collaboration.
 
-# The concept
+## The concept
 View a [recording](https://mh-engage.ltcc.tuwien.ac.at/engage/ui/watch.html?id=d6d7c7f6-702c-11e5-a1ab-ab30aab46c00) of a talk where the concept behind Repocad is explained.
 
 # Intended audience
